@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: securegit
+Version: 0.7.0
+Summary: Secure Git repository encryption tool
+Requires-Python: >=3.8
+Requires-Dist: click
+Requires-Dist: GitPython
+Requires-Dist: pycryptodome
+Requires-Dist: cryptography
+Requires-Dist: diff-match-patch
+Requires-Dist: requests
